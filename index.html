@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>jQuery Task Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <main class="app">
+
+        <header class="app-header">
+            <div>
+                <h1 id="pageTitle">Task Manager</h1>
+                <p>Organise your daily activities using jQuery.</p>
+            </div>
+
+            <button id="themeButton">
+                Dark Mode
+            </button>
+        </header>
+
+        <section class="task-form-section">
+
+            <h2>Add a New Task</h2>
+
+            <div class="form-group">
+                <label for="taskInput">Task</label>
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="For example: Complete JavaScript activity"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="categoryInput">Category</label>
+
+                <select id="categoryInput">
+                    <option value="">Select a category</option>
+                    <option value="Study">Study</option>
+                    <option value="Work">Work</option>
+                    <option value="Personal">Personal</option>
+                </select>
+            </div>
+
+            <button id="addTaskButton">
+                Add Task
+            </button>
+
+            <p id="message"></p>
+
+        </section>
+
+        <section class="controls-section">
+
+            <div class="form-group">
+                <label for="searchInput">Search Tasks</label>
+
+                <input
+                    type="text"
+                    id="searchInput"
+                    placeholder="Search by task name"
+                >
+            </div>
+
+            <div class="filter-buttons">
+                <button class="filter-button" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-button" data-filter="active">
+                    Active
+                </button>
+
+                <button class="filter-button" data-filter="completed">
+                    Completed
+                </button>
+            </div>
+
+        </section>
+
+        <section class="statistics-section">
+
+            <div class="stat-card">
+                <span id="totalTasks">0</span>
+                <p>Total Tasks</p>
+            </div>
+
+            <div class="stat-card">
+                <span id="completedTasks">0</span>
+                <p>Completed</p>
+            </div>
+
+            <div class="stat-card">
+                <span id="activeTasks">0</span>
+                <p>Active</p>
+            </div>
+
+        </section>
+
+        <section class="task-list-section">
+
+            <div class="section-heading">
+                <h2>Your Tasks</h2>
+
+                <button id="toggleTasksButton">
+                    Hide Tasks
+                </button>
+            </div>
+
+            <ul id="taskList"></ul>
+
+            <p id="emptyMessage">
+                No tasks have been added.
+            </p>
+
+        </section>
+
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
